@@ -1,0 +1,21 @@
+# Backstage catalogue entry for this repo (ADR-0024, platform-handbook#123).
+# Discovered by the aeroflow-air Backstage instance (aeroflow-air/backstage).
+# Domains, Systems and the event-bus Resource live in platform-handbook/catalog/.
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: infra-platform
+  title: Platform Bicep modules
+  description: >-
+    Source of the governed br/platform Bicep modules (ADR-0006), starting with
+    container-app-service (ADR-0007). Nothing is published yet.
+  annotations:
+    github.com/project-slug: aeroflow-air/infra-platform
+  tags:
+    - bicep
+    - iac
+spec:
+  type: infrastructure
+  lifecycle: experimental
+  owner: group:platform
+  system: developer-platform
